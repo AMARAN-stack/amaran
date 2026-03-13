@@ -1,0 +1,339 @@
+body {
+
+    margin: 0;
+    font-family: Segoe UI;
+    background: #0b0e14;
+    color: white;
+
+}
+
+
+/* HERO */
+
+.hero {
+
+    height: 100vh;
+
+    background: url("kailash.jpg");
+
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+.overlay {
+
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.5);
+
+}
+
+.hero-content {
+
+    position: relative;
+    z-index: 2;
+
+}
+
+.hero h1 {
+
+    font-size: 70px;
+    color: #00ffd0;
+
+}
+
+.tagline {
+
+    font-size: 22px;
+    margin-bottom: 20px;
+
+}
+
+.shiva {
+
+    width: 250px;
+
+    filter: drop-shadow(0 0 25px rgba(0, 255, 200, 0.7));
+
+    animation: divineGlow 4s ease-in-out infinite;
+
+    cursor: pointer;
+
+}
+
+@keyframes divineGlow {
+
+    0% {
+        filter: drop-shadow(0 0 15px rgba(0, 255, 200, 0.5));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 40px rgba(0, 255, 200, 0.9));
+    }
+
+    100% {
+        filter: drop-shadow(0 0 15px rgba(0, 255, 200, 0.5));
+    }
+
+}
+
+
+
+/* INTRO */
+
+.container {
+
+    display: flex;
+    gap: 40px;
+
+    padding: 80px 10%;
+
+    align-items: center;
+
+}
+
+.container img {
+
+    width: 350px;
+    border-radius: 10px;
+
+}
+
+
+
+/* SPECIAL */
+
+.special {
+
+    text-align: center;
+
+    padding: 80px 10%;
+
+}
+
+.cards {
+
+    display: flex;
+
+    gap: 30px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+}
+
+.card {
+
+    background: #161a22;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    width: 250px;
+
+}
+
+
+
+/* SCIENCE */
+
+.science {
+
+    display: flex;
+
+    gap: 40px;
+
+    padding: 80px 10%;
+
+    align-items: center;
+
+}
+
+.science img {
+
+    width: 350px;
+    border-radius: 10px;
+
+}
+
+
+
+/* DESCRIPTION */
+
+.description {
+
+    text-align: center;
+
+    padding: 80px 15%;
+
+}
+
+
+
+footer {
+
+    background: #000;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+    .container,
+    .science {
+
+        flex-direction: column;
+
+    }
+
+    .hero h1 {
+
+        font-size: 40px;
+
+    }
+
+}
+
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: transparent url("https://www.transparenttextures.com/patterns/stardust.png");
+    animation: starsMove 100s linear infinite;
+    z-index: -2;
+}
+
+@keyframes starsMove {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 10000px 5000px;
+    }
+}
+
+section {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition: all 1s ease;
+
+}
+
+.leaf {
+
+    position: fixed;
+
+    top: -50px;
+
+    width: 35px;
+
+    opacity: 0.8;
+
+    animation: fall linear infinite;
+
+    pointer-events: none;
+
+}
+
+@keyframes fall {
+
+    0% {
+
+        transform: translateY(-50px) rotate(0deg);
+
+    }
+
+    100% {
+
+        transform: translateY(110vh) rotate(180deg);
+
+    }
+
+}
+
+@keyframes fall {
+
+    0% {
+
+        transform: translateY(-50px) rotate(0deg);
+
+    }
+
+    100% {
+
+        transform: translateY(110vh) rotate(360deg);
+
+    }
+
+}
+
+#cosmicSky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -3;
+    background: black;
+}
+
+#loader {
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    background: black;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 40px;
+
+    z-index: 9999;
+
+    color: #00ffd0;
+
+    animation: fadeLoader 3s forwards;
+
+}
+
+@keyframes fadeLoader {
+
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+}
